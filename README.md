@@ -43,6 +43,7 @@
 | [0014-longest-common-prefix](https://github.com/Shikrdey/DSA-leetcode/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/Shikrdey/DSA-leetcode/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/Shikrdey/DSA-leetcode/tree/master/0242-valid-anagram) |
+| [0344-reverse-string](https://github.com/Shikrdey/DSA-leetcode/tree/master/0344-reverse-string) |
 ## Trie
 |  |
 | ------- |
@@ -76,4 +77,8 @@
 | ------- |
 | [0705-design-hashset](https://github.com/Shikrdey/DSA-leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Shikrdey/DSA-leetcode/tree/master/0706-design-hashmap) |
+## Two Pointers
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/Shikrdey/DSA-leetcode/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
