@@ -10,6 +10,7 @@
 | [0049-group-anagrams](https://github.com/Shikrdey/DSA-leetcode/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Shikrdey/DSA-leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Shikrdey/DSA-leetcode/tree/master/0217-contains-duplicate) |
+| [0705-design-hashset](https://github.com/Shikrdey/DSA-leetcode/tree/master/0705-design-hashset) |
 | [1929-concatenation-of-array](https://github.com/Shikrdey/DSA-leetcode/tree/master/1929-concatenation-of-array) |
 ## Simulation
 |  |
@@ -23,6 +24,7 @@
 | [0169-majority-element](https://github.com/Shikrdey/DSA-leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Shikrdey/DSA-leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Shikrdey/DSA-leetcode/tree/master/0242-valid-anagram) |
+| [0705-design-hashset](https://github.com/Shikrdey/DSA-leetcode/tree/master/0705-design-hashset) |
 ## Sorting
 |  |
 | ------- |
@@ -52,4 +54,16 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Shikrdey/DSA-leetcode/tree/master/0169-majority-element) |
+## Linked List
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/Shikrdey/DSA-leetcode/tree/master/0705-design-hashset) |
+## Design
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/Shikrdey/DSA-leetcode/tree/master/0705-design-hashset) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/Shikrdey/DSA-leetcode/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
