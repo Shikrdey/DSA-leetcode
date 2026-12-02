@@ -10,6 +10,7 @@
 | [0049-group-anagrams](https://github.com/Shikrdey/DSA-leetcode/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Shikrdey/DSA-leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Shikrdey/DSA-leetcode/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Shikrdey/DSA-leetcode/tree/master/0229-majority-element-ii) |
 | [0705-design-hashset](https://github.com/Shikrdey/DSA-leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Shikrdey/DSA-leetcode/tree/master/0706-design-hashmap) |
 | [1929-concatenation-of-array](https://github.com/Shikrdey/DSA-leetcode/tree/master/1929-concatenation-of-array) |
@@ -24,6 +25,7 @@
 | [0049-group-anagrams](https://github.com/Shikrdey/DSA-leetcode/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Shikrdey/DSA-leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Shikrdey/DSA-leetcode/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Shikrdey/DSA-leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Shikrdey/DSA-leetcode/tree/master/0242-valid-anagram) |
 | [0705-design-hashset](https://github.com/Shikrdey/DSA-leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Shikrdey/DSA-leetcode/tree/master/0706-design-hashmap) |
@@ -33,6 +35,7 @@
 | [0049-group-anagrams](https://github.com/Shikrdey/DSA-leetcode/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Shikrdey/DSA-leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Shikrdey/DSA-leetcode/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Shikrdey/DSA-leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Shikrdey/DSA-leetcode/tree/master/0242-valid-anagram) |
 ## String
 |  |
@@ -52,10 +55,12 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Shikrdey/DSA-leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Shikrdey/DSA-leetcode/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Shikrdey/DSA-leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Shikrdey/DSA-leetcode/tree/master/0229-majority-element-ii) |
 ## Linked List
 |  |
 | ------- |
