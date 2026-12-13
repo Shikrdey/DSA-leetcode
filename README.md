@@ -8,6 +8,7 @@
 | [0001-two-sum](https://github.com/Shikrdey/DSA-leetcode/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/Shikrdey/DSA-leetcode/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/Shikrdey/DSA-leetcode/tree/master/0049-group-anagrams) |
+| [0088-merge-sorted-array](https://github.com/Shikrdey/DSA-leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Shikrdey/DSA-leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Shikrdey/DSA-leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Shikrdey/DSA-leetcode/tree/master/0229-majority-element-ii) |
@@ -33,6 +34,7 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Shikrdey/DSA-leetcode/tree/master/0049-group-anagrams) |
+| [0088-merge-sorted-array](https://github.com/Shikrdey/DSA-leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Shikrdey/DSA-leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Shikrdey/DSA-leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Shikrdey/DSA-leetcode/tree/master/0229-majority-element-ii) |
@@ -83,6 +85,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/Shikrdey/DSA-leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Shikrdey/DSA-leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Shikrdey/DSA-leetcode/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/Shikrdey/DSA-leetcode/tree/master/0680-valid-palindrome-ii) |
