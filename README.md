@@ -12,12 +12,14 @@
 | [0169-majority-element](https://github.com/Shikrdey/DSA-leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Shikrdey/DSA-leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Shikrdey/DSA-leetcode/tree/master/0229-majority-element-ii) |
+| [0682-baseball-game](https://github.com/Shikrdey/DSA-leetcode/tree/master/0682-baseball-game) |
 | [0705-design-hashset](https://github.com/Shikrdey/DSA-leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Shikrdey/DSA-leetcode/tree/master/0706-design-hashmap) |
 | [1929-concatenation-of-array](https://github.com/Shikrdey/DSA-leetcode/tree/master/1929-concatenation-of-array) |
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/Shikrdey/DSA-leetcode/tree/master/0682-baseball-game) |
 | [1929-concatenation-of-array](https://github.com/Shikrdey/DSA-leetcode/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
@@ -94,4 +96,8 @@
 |  |
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/Shikrdey/DSA-leetcode/tree/master/0680-valid-palindrome-ii) |
+## Stack
+|  |
+| ------- |
+| [0682-baseball-game](https://github.com/Shikrdey/DSA-leetcode/tree/master/0682-baseball-game) |
 <!---LeetCode Topics End-->
