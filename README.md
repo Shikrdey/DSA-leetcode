@@ -16,6 +16,7 @@
 | [0682-baseball-game](https://github.com/Shikrdey/DSA-leetcode/tree/master/0682-baseball-game) |
 | [0705-design-hashset](https://github.com/Shikrdey/DSA-leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Shikrdey/DSA-leetcode/tree/master/0706-design-hashmap) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Shikrdey/DSA-leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1929-concatenation-of-array](https://github.com/Shikrdey/DSA-leetcode/tree/master/1929-concatenation-of-array) |
 | [3708-longest-fibonacci-subarray](https://github.com/Shikrdey/DSA-leetcode/tree/master/3708-longest-fibonacci-subarray) |
 ## Simulation
@@ -105,4 +106,8 @@
 | ------- |
 | [0071-simplify-path](https://github.com/Shikrdey/DSA-leetcode/tree/master/0071-simplify-path) |
 | [0682-baseball-game](https://github.com/Shikrdey/DSA-leetcode/tree/master/0682-baseball-game) |
+## Math
+|  |
+| ------- |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Shikrdey/DSA-leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 <!---LeetCode Topics End-->
