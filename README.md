@@ -54,6 +54,7 @@
 | [0242-valid-anagram](https://github.com/Shikrdey/DSA-leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Shikrdey/DSA-leetcode/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/Shikrdey/DSA-leetcode/tree/master/0680-valid-palindrome-ii) |
+| [1704-determine-if-string-halves-are-alike](https://github.com/Shikrdey/DSA-leetcode/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1768-merge-strings-alternately](https://github.com/Shikrdey/DSA-leetcode/tree/master/1768-merge-strings-alternately) |
 ## Trie
 |  |
@@ -68,6 +69,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/Shikrdey/DSA-leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Shikrdey/DSA-leetcode/tree/master/0229-majority-element-ii) |
+| [1704-determine-if-string-halves-are-alike](https://github.com/Shikrdey/DSA-leetcode/tree/master/1704-determine-if-string-halves-are-alike) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
