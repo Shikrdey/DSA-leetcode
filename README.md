@@ -18,6 +18,7 @@
 | [0706-design-hashmap](https://github.com/Shikrdey/DSA-leetcode/tree/master/0706-design-hashmap) |
 | [1037-valid-boomerang](https://github.com/Shikrdey/DSA-leetcode/tree/master/1037-valid-boomerang) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Shikrdey/DSA-leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1403-minimum-subsequence-in-non-increasing-order](https://github.com/Shikrdey/DSA-leetcode/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 | [1929-concatenation-of-array](https://github.com/Shikrdey/DSA-leetcode/tree/master/1929-concatenation-of-array) |
 | [3708-longest-fibonacci-subarray](https://github.com/Shikrdey/DSA-leetcode/tree/master/3708-longest-fibonacci-subarray) |
 ## Simulation
@@ -45,6 +46,7 @@
 | [0217-contains-duplicate](https://github.com/Shikrdey/DSA-leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Shikrdey/DSA-leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Shikrdey/DSA-leetcode/tree/master/0242-valid-anagram) |
+| [1403-minimum-subsequence-in-non-increasing-order](https://github.com/Shikrdey/DSA-leetcode/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 ## String
 |  |
 | ------- |
@@ -104,6 +106,7 @@
 |  |
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/Shikrdey/DSA-leetcode/tree/master/0680-valid-palindrome-ii) |
+| [1403-minimum-subsequence-in-non-increasing-order](https://github.com/Shikrdey/DSA-leetcode/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 ## Stack
 |  |
 | ------- |
