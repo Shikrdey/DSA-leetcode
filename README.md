@@ -59,6 +59,7 @@
 | [0680-valid-palindrome-ii](https://github.com/Shikrdey/DSA-leetcode/tree/master/0680-valid-palindrome-ii) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/Shikrdey/DSA-leetcode/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1768-merge-strings-alternately](https://github.com/Shikrdey/DSA-leetcode/tree/master/1768-merge-strings-alternately) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/Shikrdey/DSA-leetcode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 ## Trie
 |  |
 | ------- |
@@ -107,6 +108,7 @@
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/Shikrdey/DSA-leetcode/tree/master/0680-valid-palindrome-ii) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/Shikrdey/DSA-leetcode/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/Shikrdey/DSA-leetcode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 ## Stack
 |  |
 | ------- |
@@ -121,4 +123,8 @@
 |  |
 | ------- |
 | [1037-valid-boomerang](https://github.com/Shikrdey/DSA-leetcode/tree/master/1037-valid-boomerang) |
+## Enumeration
+|  |
+| ------- |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/Shikrdey/DSA-leetcode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 <!---LeetCode Topics End-->
