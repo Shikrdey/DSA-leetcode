@@ -82,6 +82,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Shikrdey/DSA-leetcode/tree/master/0002-add-two-numbers) |
 | [0705-design-hashset](https://github.com/Shikrdey/DSA-leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Shikrdey/DSA-leetcode/tree/master/0706-design-hashmap) |
 ## Design
@@ -117,6 +118,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Shikrdey/DSA-leetcode/tree/master/0002-add-two-numbers) |
 | [1037-valid-boomerang](https://github.com/Shikrdey/DSA-leetcode/tree/master/1037-valid-boomerang) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Shikrdey/DSA-leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Geometry
@@ -127,4 +129,8 @@
 |  |
 | ------- |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/Shikrdey/DSA-leetcode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Shikrdey/DSA-leetcode/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
