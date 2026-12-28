@@ -83,6 +83,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Shikrdey/DSA-leetcode/tree/master/0002-add-two-numbers) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Shikrdey/DSA-leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0705-design-hashset](https://github.com/Shikrdey/DSA-leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Shikrdey/DSA-leetcode/tree/master/0706-design-hashmap) |
 ## Design
@@ -98,6 +99,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Shikrdey/DSA-leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shikrdey/DSA-leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/Shikrdey/DSA-leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Shikrdey/DSA-leetcode/tree/master/0125-valid-palindrome) |
