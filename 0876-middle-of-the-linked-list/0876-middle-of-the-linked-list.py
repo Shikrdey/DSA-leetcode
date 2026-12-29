@@ -11,12 +11,9 @@ class Solution:
         while head is not None:
             l+=1
             head = head.next
-        if l%2==1:
-            for _ in range(l//2):
-                ite = ite.next
-            return ite
-        else:
-            for _ in range((l//2)):
-                ite = ite.next
-            return ite
+    
+        for _ in range(l//2):
+            ite = ite.next
+        return ite
+       
 
