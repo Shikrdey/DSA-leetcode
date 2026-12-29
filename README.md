@@ -87,6 +87,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/Shikrdey/DSA-leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0705-design-hashset](https://github.com/Shikrdey/DSA-leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Shikrdey/DSA-leetcode/tree/master/0706-design-hashmap) |
+| [0876-middle-of-the-linked-list](https://github.com/Shikrdey/DSA-leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Design
 |  |
 | ------- |
@@ -106,6 +107,7 @@
 | [0125-valid-palindrome](https://github.com/Shikrdey/DSA-leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Shikrdey/DSA-leetcode/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/Shikrdey/DSA-leetcode/tree/master/0680-valid-palindrome-ii) |
+| [0876-middle-of-the-linked-list](https://github.com/Shikrdey/DSA-leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [1768-merge-strings-alternately](https://github.com/Shikrdey/DSA-leetcode/tree/master/1768-merge-strings-alternately) |
 ## Greedy
 |  |
