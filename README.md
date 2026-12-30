@@ -85,6 +85,7 @@
 | [0002-add-two-numbers](https://github.com/Shikrdey/DSA-leetcode/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Shikrdey/DSA-leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/Shikrdey/DSA-leetcode/tree/master/0021-merge-two-sorted-lists) |
+| [0086-partition-list](https://github.com/Shikrdey/DSA-leetcode/tree/master/0086-partition-list) |
 | [0203-remove-linked-list-elements](https://github.com/Shikrdey/DSA-leetcode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Shikrdey/DSA-leetcode/tree/master/0206-reverse-linked-list) |
 | [0705-design-hashset](https://github.com/Shikrdey/DSA-leetcode/tree/master/0705-design-hashset) |
@@ -105,6 +106,7 @@
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Shikrdey/DSA-leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shikrdey/DSA-leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0086-partition-list](https://github.com/Shikrdey/DSA-leetcode/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/Shikrdey/DSA-leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Shikrdey/DSA-leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Shikrdey/DSA-leetcode/tree/master/0344-reverse-string) |
